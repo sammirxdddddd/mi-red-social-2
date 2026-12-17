@@ -1,3 +1,6 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="GreenSleep Channel",GreenSleep Channel
+#EXTINF:-1 tvg-id="greensleep" tvg-name="GreenSleep Channel" tvg-logo="https://files.catbox.moe/a82705.png" group-title="Relax & Nature",GreenSleep Channel
 https://princess-centers-commodity-vary.trycloudflare.com/live.m3u8
+
+#EXTINF:-1 tvg-id="boing" tvg-name="Boing España" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/95/Boing_2020.svg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Boing",boing españa
+http://digisat.ddns.net:4022/udp/239.0.5.177:8208
